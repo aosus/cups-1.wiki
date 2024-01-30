@@ -79,10 +79,11 @@ https://docs.docker.com/config/daemon/ipv6/#use-ipv6-for-the-default-bridge-netw
     { "base": "172.24.0.0/14", "size": 16 },
     { "base": "172.28.0.0/14", "size": 16 },
     { "base": "192.168.0.0/16", "size": 20 },
-    { "base": "fd8b:8e20::/104", "size": 112 }
+    { "base": "fd2d:f14e::/104", "size": 112 }
   ],
-  "live-restore": true,
-  "userns-remap": "1000"
+  "userland-proxy": false,
+  "live-restore": true
+}
 }
 ```
 I disabled userland-proxy because native iptables networking should be much faster, without too many issues.
