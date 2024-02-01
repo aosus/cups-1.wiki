@@ -8,7 +8,7 @@ Ram: 16 GB
 
 Host: Netcup
 
-Location: Nuremberg
+Location: Nectup Nuremberg
 
 OS: Debian 12 Bullseye
 
